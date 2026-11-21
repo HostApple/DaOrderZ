@@ -1,4 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Freckle+Face&display=swap');
+*{
+    font-family: 'Freckle Face',cursive;
+}
+
+button,
+input,
+textarea,
+select{
+    font-family: 'Freckle Face',cursive;
+}
 @font-face{
     font-family: "Frac Sans";
     src: url("fonts/frac-sans.woff2") format("woff2");
