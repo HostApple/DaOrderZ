@@ -934,6 +934,40 @@ footer {
 
 
 
+.passcut{
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px 0;
+
+}
+
+
+
+
+
+
+
+
+#clear-passes,
+.remove-pass{
+    padding: 15px 15px;
+    border: 1px solid #5a5757;
+    background: #000000;
+    color: white;
+    font-family: 'Freckle Face', cursive;
+    cursor: pointer;
+    transition: 0.2s ease;
+
+}
+
+#clear-passes:hover,
+.remove-pass:hover{
+    background: white;
+    color: #000000;
+}
+
+
+
 
 
 
