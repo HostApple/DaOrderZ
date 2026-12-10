@@ -1,3 +1,6 @@
+// here are the menu items , I kept the theme of it being with the Da-blabla rule and i think ill add more stuff ngl 
+
+
 const menu = [
     {
         id: 1,
@@ -76,7 +79,7 @@ let activeCategory = "ALL";
 //mnu renderr
 
 const menugrd = document.getElementById("menu-grd");
-const filters = document.getElementById("filters");
+const filters = document.getElementById("filters"); // this is for making it b/w for the phantom look and feel
 
 
 
@@ -105,11 +108,6 @@ function rndFilters(){
     });
 }
 
-
-
-
-
-
 function renderMenu() {
     menugrd.innerHTML = "";
 
@@ -133,18 +131,7 @@ function renderMenu() {
         const image = document.createElement("img");
 
         image.src=item.image;
-        image.alt = item.name ; 
         image.loading = "lazy";
-        image.onerror = () => {
-
-            image.removeAttribute("src");
-            image.alt = `${item.name} -- pic coming soon gng :v/`;
-        };
-
-
-
-
-
 
 
 
@@ -153,33 +140,11 @@ function renderMenu() {
         const title = document.createElement("h3");
         title.textContent=item.name;
 
-
-
-
-
-
         const description = document.createElement("p");
         description.textContent=item.description;
 
-
-
-
-
         const price = document.createElement("p");
-        price.textContent = `৳${item.price}`;
-
-
-
-
-
-
-
-
-
-
-
-
-
+        price.textContent = `৳${item.price}`; // uses BDT ( bangladeshi taka as currency ) . ill be using this becase i want to keep it a bangladeshi secret sus shady foodsite xD
         const button = document.createElement("button");
         button.textContent = "ADD TO DA BAG +";
 
@@ -188,7 +153,7 @@ function renderMenu() {
 
 
 
-        crd.append(image,title,description,price,button,);
+        crd.append(image,title,description,price,button,); // appends the stuff
         menugrd.appendChild(crd);
     });
 }
@@ -199,19 +164,19 @@ renderMenu();
 
 
 
-// genuienly if it wasnt for pixl i wouldnt be doing this TwT
+// genuienly if it wasnt for pixl( NOT ITS FOR PHANTOM TwT) i wouldnt be doing this TwT
 
 
 
 const crtcount = document.getElementById("cart-count");
 const crtitems = document.getElementById("crtitems");
 const crtTotal = document.getElementById("crt-total");
-const crtpnl = document.getElementById("crt-pnl");
+const crtpnl = document.getElementById("crt-pnl");// easier if its insite a variable 
 
 
 
 
-function adtcrt(id) {
+function adtcrt(id) { // add to cart was kinda hard but the logic was very simple
 
     const existingitem = crt.find(item => item.id === id);
 
@@ -307,7 +272,7 @@ function rndrcrt(){
         const details = document.createElement("span");
         const minusbutton = document.createElement("button");
         const plusbutton = document.createElement("button");    
-        const removebutton = document.createElement("button");
+        const removebutton = document.createElement("button");       // row,details,minus button for removing . plus button for adding the qualtity , and remove buttton for removing the stuff are added here with a variable because this will make the process more smooth
 
 
 
@@ -390,8 +355,9 @@ checkotbtn.addEventListener("click",()=>{
     const noobnem=npcnm.value.trim();
 
     if(crt.length ===0){
-        crtmsg.textContent="da bag is empty mate";
-        return ;
+        crtmsg.textContent="da bag is empty mate";  //british slag ?
+        return ;                                       // i used british slng becuase bangladesh was conquired by britain before and alot of bangladeshi people live in the UK so i thought it would sound cool
+
 
     }
 
@@ -399,7 +365,8 @@ checkotbtn.addEventListener("click",()=>{
 
 
     if (noobnem === "") {
-    crtmsg.textContent = "PUT YOUR NAME BRUVVV";
+    crtmsg.textContent = "PUT YOUR NAME BRUVVV"; //bruv xD
+    
     return;
     }
 
