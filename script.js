@@ -366,7 +366,7 @@ checkotbtn.addEventListener("click",()=>{
 
     if (noobnem === "") {
     crtmsg.textContent = "PUT YOUR NAME BRUVVV"; //bruv xD
-    
+
     return;
     }
 
@@ -453,3 +453,4 @@ window.addEventListener("load",function(){
 
 
 
+    
