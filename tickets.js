@@ -4,7 +4,7 @@ let  orders =JSON.parse(localStorage.getItem("daorderz-orderz")) || [];
 
 
 const tcktlst=document.getElementById("tcktlst");
-const sttuss=[
+const sttuss=[     // status is typed sttuss because my a key wasnt working and i thought this was funny
     "shi we buzy w8",
     "we cookin rn broski",
     "DAWG WE READYYY",
@@ -28,11 +28,12 @@ function renderTickets(){
 
 
     if(orders.length===0){
-        const fak =document.createElement("div");
+        const fak =document.createElement("div"); // fak isnt a swear word its just a varible 
+
 
 
         fak.className="empty-tickets";
-        fak.textContent="NO PASSES YET TwT";
+        fak.textContent="NO PASSES YET TwT"; 
         tcktlst.appendChild(fak);
 
 
@@ -57,7 +58,7 @@ function renderTickets(){
 
 
     const tp=document.createElement("div")
-    tp.className="ticket-top";
+    tp.className="ticket-top"; 
 
 
 
@@ -80,7 +81,7 @@ function renderTickets(){
 
     const num=document.createElement("span");
     num.className="ticket-number";
-    num.textContent=`PASS#${String(order.id).padStart(4,0)}`;
+    num.textContent=`PASS#${String(order.id).padStart(4,0)}`; // creats a pass with a number that it relative
     tp.append(brand,num);
 
 
@@ -137,8 +138,6 @@ function renderTickets(){
 
     const discount=document.createElement("p");
     discount.className="ticket-date";
-    discount.textContent= `DINO DISCOUNT:${Number(order.discountpercent||0).toFixed(1)}%`;
-    const dt=document.createElement("p");
     dt.className="ticket-date";
     dt.textContent=order.dt || "DaOrderZ pass";
     main.append(tp,npc,itm,total,dt,discount);
@@ -219,7 +218,7 @@ clearbtn.addEventListener("click",()=> {
         return;
 
 
-    if(!confirm("CKEAR ALL DaOrderZ passes?"))
+    if(!confirm("CLEAR ALL DaOrderZ passes?"))
         return;
 
 
@@ -229,4 +228,4 @@ clearbtn.addEventListener("click",()=> {
     saveOrders();
     renderTickets();
 })
-renderTickets();
+renderTickets(); // i really wanted to add a dino game which uhh gives you discount but it was way to complicated .

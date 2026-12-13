@@ -1,6 +1,4 @@
-// here are the menu items , I kept the theme of it being with the Da-blabla rule and i think ill add more stuff ngl 
-
-
+// here are the menu items , I kept the theme of it being with the Da-blabla rule and i think ill add more stuff ngl        
 const menu = [
     {
         id: 1,
