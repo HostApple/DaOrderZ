@@ -5,7 +5,7 @@ const menu = [
         name:"DAHAPPY SMASH",
         category: "BURGERS" ,
         price: 670,
-        image:"images/dacat.png",
+        image:"images/dahappysmash.jpg",
         description:"DOUBLE SMASH WITH ZESTIFIED MAGIC AND DAHAPPY STUFF",
 
     },
@@ -14,7 +14,7 @@ const menu = [
         name: "DATHICC fries",
         category: "SIDES",
         price : 167,
-        image:"images/full_moon.jpg",
+        image:"images/fries.png",
         description:"EXTRA ZESTIFIED THICC FRIES ",
 
 
@@ -26,7 +26,7 @@ const menu = [
         name:"DaCoke ( the legal stuff )",
         category:"DRINKS",
         price: 67 , 
-        image:"images/dacat.png",
+        image:"images/dacola.gif",
         description:"Might have side effects , cant assure you :3"
         ,
     },
@@ -36,7 +36,7 @@ const menu = [
         name: "Da dob dob ",
         category:"BURGERS",
         price:1670,
-        image:"images/full_moon.jpg",
+        image:"images/dabobob.png",
         description: "A BIG BIG BIG BURGER ( not with skibidy side effects btw)",
     },
 
@@ -45,7 +45,7 @@ const menu = [
         name:"ZESTYPLINGS",
         category: "SIDES",
         price: 670,
-        image:"images/full_moon.jpg",
+        image:"images/zestyplings.png",
         description: " TOPPED WITH ZESTY SAUCE FROM HOSTAPPLE HIMSELF",
 
     },
@@ -57,7 +57,7 @@ const menu = [
         name:"secret",
         category:"SECRET",
         price:6.7,
-        image:"images/full_moon.jpg",
+        image:"images/dacat.png",
         description:"totally not sus",
     }
 
