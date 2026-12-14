@@ -136,11 +136,11 @@ function renderTickets(){
 
 
 
-    const discount=document.createElement("p");
-    discount.className="ticket-date";
+    const dt=document.createElement("p");
+    dt.className="ticket-date";
     dt.className="ticket-date";
     dt.textContent=order.dt || "DaOrderZ pass";
-    main.append(tp,npc,itm,total,dt,discount);
+    main.append(tp,npc,itm,total,dt,);
 
 
 
