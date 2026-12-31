@@ -5,7 +5,7 @@ const menu = [
         name:"DAHAPPY SMASH",
         category: "BURGERS" ,
         price: 670,
-        image:"images/dahappysmash.jpg",
+        image:"images/pixilart-drawing.png",
         description:"DOUBLE SMASH WITH ZESTIFIED MAGIC AND DAHAPPY STUFF",
 
     },
@@ -14,7 +14,7 @@ const menu = [
         name: "DATHICC fries",
         category: "SIDES",
         price : 167,
-        image:"images/fries.png",
+        image:"images/cfr22b440fd23faws3.png",
         description:"EXTRA ZESTIFIED THICC FRIES ",
 
 
@@ -26,7 +26,7 @@ const menu = [
         name:"DaCoke ( the legal stuff )",
         category:"DRINKS",
         price: 67 , 
-        image:"images/dacola.gif",
+        image:"images/pixilart-drawing (1).png",
         description:"Might have side effects , cant assure you :3"
         ,
     },
@@ -36,7 +36,7 @@ const menu = [
         name: "Da dob dob ",
         category:"BURGERS",
         price:1670,
-        image:"images/dabobob.png",
+        image:"images/untitled-pixel-art@4x (2).png",
         description: "A BIG BIG BIG BURGER ( not with skibidy side effects btw)",
     },
 
@@ -45,7 +45,7 @@ const menu = [
         name:"ZESTYPLINGS",
         category: "SIDES",
         price: 670,
-        image:"images/zestyplings.png",
+        image:"images/untitled-pixel-art@4x (4).png",
         description: " TOPPED WITH ZESTY SAUCE FROM HOSTAPPLE HIMSELF",
 
     },
@@ -59,7 +59,25 @@ const menu = [
         price:6.7,
         image:"images/dacat.png",
         description:"totally not sus",
-    }
+    },
+
+    {
+        id:7,
+        name:"wakabugir",
+        category:"BURGERS",
+        price:47124,
+        image:"images/untitled-pixel-art@4x (2).png",
+        description:"could walk off your plate",
+    },
+
+    {
+        id:8,
+        name:"girimis sek",
+        category:"DRINKS",
+        price:0,
+        image:"images/untitled-pixel-art@4x (5).png",
+        description:"urm... its free guess why :3",
+    },
 
 
 
