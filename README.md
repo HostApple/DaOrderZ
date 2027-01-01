@@ -25,6 +25,10 @@ the stuff is saved inside your website locally
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0C9Z8Y1RNH/repo/HostApple/DaOrderZ)
 ![Hackatime Heatmap](https://heatmap.shymike.dev/?id=75424&timezone=UTC)
+____________________________________________________________________________________________________________
+
+# UPDATE
+i changed the photos and drew them myself . i cant draw so dont go harsh on me :3 
 
 
 
